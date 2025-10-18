@@ -33,7 +33,7 @@ int main(void){
     fgets(city, sizeof(city), stdin );
     city[strcspn(city, "\n")] = 0;
     
-    if (age >= 18 && strcmp(status, "single") == 0)
+    if (age >= 18)
 {
 printf("congrats you are a member now you can visit us tomorow irl for more informations");
 }
