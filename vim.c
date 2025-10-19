@@ -33,12 +33,10 @@ int main(void){
     fgets(city, sizeof(city), stdin );
     city[strcspn(city, "\n")] = 0;
     
-    if (age >= 18 && strcmp(gender, "male") == 0)
+    if ((age >= 18 && strcmp(gender, "male") == 0) && strcmp(status, "married") == 0 && strcmp(country, "morroco") == 0)
 {
-printf("congrats you are a member now you can visit us tomorow irl for more informations");
+printf("mbrook t9dr tbdna m3ana mn ghda dyal lbar7!");
 }
-
-
 
 
 
